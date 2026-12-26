@@ -59,10 +59,10 @@
 
 | การทดสอบ | จำนวน | ผ่านเมื่อ (เกณฑ์สมมติ) |
 | --- | --- | --- |
-| สัมภาษณ์พฤติกรรม | 12–15 คน | ≥8 คนบันทึกหรือแชร์การอ่านอยู่แล้ว |
-| Clickable prototype | 6–8 คน | ≥5 คน log หนังสือได้เองโดยไม่ช่วย |
-| Waitlist จาก creator 3–5 ราย | 2 สัปดาห์ | ≥150 คน |
-| ทดสอบ catalog ด้วย ISBN ไทย | 200 เล่ม | รู้อัตราพบข้อมูลและปกจริง |
+| สัมภาษณ์พฤติกรรม | 12–15 คน | ≥8 คนเล่าเหตุการณ์จริงล่าสุดที่มีปัญหาในการจำ บันทึก หรือหาเล่มต่อไป; มีคนไม่โพสต์ ≥4 คน |
+| Clickable prototype (ทำใน M2) | 6–8 คน | ≥5 คน log หนังสือได้เองโดยไม่ช่วย |
+| Waitlist จาก creator 3–5 ราย (หลังคัดชื่อเบื้องต้น หรือไม่ใช้ชื่อแบรนด์) | 2 สัปดาห์ | ≥150 คน |
+| ทดสอบ catalog ด้วย ISBN ไทย | 200 เล่ม + นิยายออนไลน์ 20 เรื่อง | ได้อัตราพบข้อมูลและปก และเลือกแนวทางตามเกณฑ์ใน [m1-plan.md](m1-plan.md) |
 
 **คำถามสัมภาษณ์**
 
@@ -277,7 +277,7 @@
 
 | Milestone | ประเภท / เวลา | Goal และ Deliverables | Dependency | Definition of Done | ต้องอนุมัติ |
 | --- | --- | --- | --- | --- | --- |
-| M1 Validate | Validation, 4 สัปดาห์ | สัมภาษณ์, waitlist, ทดสอบ ISBN, ตรวจชื่อ | อนุมัติ Foundation | ครบตาม Validation Plan | ไปต่อ/ปรับ, ชื่อ |
+| M1 Validate | Validation, 4 สัปดาห์ | สัมภาษณ์, waitlist, ทดสอบ ISBN, ตรวจชื่อ | อนุมัติ Foundation | ครบตาม Validation Plan ยกเว้น prototype | ไปต่อ/ปรับ, ชื่อ |
 | M2 Prototype | Design, 4 สัปดาห์ | PRD, Figma, ทดสอบผู้ใช้ | M1 | ≥5 คน log ได้เอง | scope และ visual |
 | M3 Core | Development, 7 สัปดาห์ | auth, catalog, diary, rating, review | M2 | flow หลักผ่านเทส | data model |
 | M4 Social | Development, 6 สัปดาห์ | follow, feed, lists, report/block | M3 | ทดสอบ RLS ผ่าน | พร้อม Closed Beta |

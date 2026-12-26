@@ -4,7 +4,7 @@
 
 ## สถานะ
 - Blueprint v0.1: **ยังรออนุมัติ Foundation** ห้ามเขียน application code, SQL migration หรือตั้งค่าโปรเจกต์จนกว่าผู้ก่อตั้งจะอนุมัติ
-- ขั้นถัดไป: M1 Validate (สัมภาษณ์, ทดสอบ ISBN ไทย, waitlist, ตรวจชื่อ)
+- M1 Validate: **อนุมัติให้เริ่มแล้ว** ดู `docs/m1-plan.md` (ไม่รวมการอนุมัติ Foundation)
 
 ## ข้อยืนยันจากผู้ก่อตั้ง
 - แกน: Reading Diary, Ratings, Reviews, Social Discovery
