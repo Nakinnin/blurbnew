@@ -3,8 +3,9 @@
 อ่าน `docs/blueprint.md` ก่อนเริ่มงานทุกครั้ง ตอบผู้ก่อตั้งเป็นภาษาไทย
 
 ## สถานะ
-- Blueprint v0.1: **ยังรออนุมัติ Foundation** ห้ามเขียน application code, SQL migration หรือตั้งค่าโปรเจกต์จนกว่าผู้ก่อตั้งจะอนุมัติ
-- M1 Validate: **อนุมัติให้เริ่มแล้ว** ดู `docs/m1-plan.md` (ไม่รวมการอนุมัติ Foundation)
+- Blueprint v0.1: **ยังรออนุมัติ Foundation**
+- รอบแรก: ผู้ก่อตั้งสั่งให้สร้างเว็บแอป mobile-first ด้วยข้อมูลตัวอย่างแล้ว (Next.js, localStorage) ห้ามต่อฐานข้อมูล เขียน SQL migration หรือเพิ่มระบบสมาชิกจนกว่าจะอนุมัติ
+- M1 Validate: **อนุมัติให้เริ่มแล้ว** ดู `docs/m1-plan.md` (พักไว้ชั่วคราวตามที่ผู้ก่อตั้งสั่ง)
 
 ## ข้อยืนยันจากผู้ก่อตั้ง
 - แกน: Reading Diary, Ratings, Reviews, Social Discovery
